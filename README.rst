@@ -63,6 +63,27 @@ for switching from viewing the documentation for the latest stable release
 to viewing the documentation for the development version or previously
 released versions.
 
+Installation
+------------
+Install the latest release from `PyPI <https://pypi.org/project/ansys-sound-core/>`_ with:
+
+.. code:: console
+
+   pip install ansys-sound-core
+
+License
+-------
+PyAnsys Sound is licensed under the MIT License. See the `LICENSE`_ file for details.
+
+PyAnsys Sound makes no commercial claim over Ansys whatsoever. This library extends the
+functionality of Ansys Sound by adding a Python interface to Ansys Sound without changing the core
+behavior or license of the original software. The use of Ansys Sound requires a legally licensed
+local copy of Ansys Sound.
+
+To get a copy of Ansys Sound, see the
+`Ansys Sound <https://ansys.synopsys.com/products/acoustics-analysis/ansys-sound>`_ page on the
+Ansys website.
+
 .. LINKS AND REFERENCES
 .. _Ansys Sound: https://www.ansys.com/sound
 .. _PyDPF-Core: https://dpf.docs.pyansys.com/version/stable/
