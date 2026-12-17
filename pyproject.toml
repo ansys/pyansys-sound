@@ -84,6 +84,10 @@ doc = [
 # `uv lock`. Consider removing when support for 3.10 and 3.11 is dropped.
 environments = ["python_version >= '3.12'"]
 
+[tool.pyansys-quality-report]
+# - DOC013: raises false positives on auto-generated rst files and underscore-separated file names.
+ignore = ["DOC013"]
+
 [tool.flit.module]
 name = "ansys.sound.core"
 
