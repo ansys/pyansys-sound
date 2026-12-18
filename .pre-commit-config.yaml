@@ -1,5 +1,17 @@
 repos:
 
+- repo: https://github.com/ansys/pre-commit-hooks
+  rev: 096d4a2ef2adf0a1613adad22cea9bcb0c4ec21f  # frozen: v0.8.5
+  hooks:
+      # PyAnsys quality report
+    - id: pyansys-quality-report
+      verbose: true
+      # Add copyright statement to files
+    - id: add-license-headers
+      files: '(src|examples|tests|docker)/.*\.(py)|\.(proto)'
+      args:
+      - --start_year=2023
+
 - repo: https://github.com/psf/black-pre-commit-mirror
   rev: 0982bca89b7560234c1b1ff8f3144ef4165c232c  # frozen: 26.12.0
   hooks:
@@ -35,16 +47,6 @@ repos:
   hooks:
   - id: check-merge-conflict
   - id: trailing-whitespace
-
-- repo: https://github.com/ansys/pre-commit-hooks
-  rev: 096d4a2ef2adf0a1613adad22cea9bcb0c4ec21f  # frozen: v0.8.5
-  hooks:
-    - id: add-license-headers
-      files: '(src|examples|tests|docker)/.*\.(py)|\.(proto)'
-      args:
-      - --start_year=2023
-    - id: pyansys-quality-report
-      verbose: true
 
 - repo: https://github.com/python-jsonschema/check-jsonschema
   rev: d1da4c0f8c655437c971dd11256394e34b4dbedd  # frozen: 0.40.0
