@@ -43,17 +43,13 @@ repos:
       files: '(src|examples|tests|docker)/.*\.(py)|\.(proto)'
       args:
       - --start_year=2023
+    - id: pyansys-quality-report
+      verbose: true
 
 - repo: https://github.com/python-jsonschema/check-jsonschema
   rev: d1da4c0f8c655437c971dd11256394e34b4dbedd  # frozen: 0.40.0
   hooks:
     - id: check-github-workflows
-
-- repo: https://github.com/ansys/pre-commit-hooks
-  rev: v0.8.5
-  hooks:
-  - id: pyansys-quality-report
-    verbose: true
 
 - repo: https://github.com/gitleaks/gitleaks.git
   rev: v8.30.1
