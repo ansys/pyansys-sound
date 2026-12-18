@@ -79,9 +79,10 @@ doc = [
 ]
 
 [tool.uv]
-# This is to ignore requirements specific to Python<3.12 (typically avoid a numpy version conflict
-# between tests and doc dependencies). It ensures uv.lock can be automatically generated with
-# `uv lock`. Consider removing when support for 3.10 and 3.11 is dropped.
+exclude-newer = "7 days"
+# This below is to ignore requirements specific to Python<3.12 (typically avoid a numpy version
+# conflict between tests and doc dependencies). It ensures uv.lock can be automatically generated
+# with `uv lock`. Consider removing when support for 3.10 and 3.11 is dropped.
 environments = ["python_version >= '3.12'"]
 
 [tool.pyansys-quality-report]
