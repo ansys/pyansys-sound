@@ -18,7 +18,7 @@ repos:
   - id: black
 
 - repo: https://github.com/pycqa/isort
-  rev: eb62da318ea543b82340f3d0a52bc0509c7e626e  # frozen: 10.0.0b3
+  rev: 322d268172060c5b55918ab64638a7a4e33914e4  # frozen: 10.0.0b4
   hooks:
   - id: isort
 
@@ -36,7 +36,7 @@ repos:
     - --ignore-words=.codespellignorewords
 
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # frozen: v0.17.6
+  rev: 580f4ecf88124e8226fb96231fe92f115d14b339  # frozen: v0.17.8
   hooks:
   - id: ruff-check
     types_or: [python]
@@ -54,6 +54,6 @@ repos:
     - id: check-github-workflows
 
 - repo: https://github.com/gitleaks/gitleaks.git
-  rev: v8.30.1
+  rev: v8.30.0
   hooks:
   - id: gitleaks
