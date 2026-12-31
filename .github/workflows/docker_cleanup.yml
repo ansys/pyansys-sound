@@ -31,7 +31,7 @@ jobs:
 
     steps:
     - name: Docker image cleanup (GHCR)
-      uses: ansys/actions/hk-package-clean-except@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
+      uses: ansys/actions/hk-package-clean-except@61245769300cc64a7cafb5d93f9546a96128072a # v11.2.3
       with:
         package-name: 'ansys-sound'
         token: ${{ secrets.GITHUB_TOKEN }}
